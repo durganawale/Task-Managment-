@@ -1,0 +1,260 @@
+/* =========================
+   GENERAL
+========================= */
+
+body {
+    background: #d9dde2;
+    font-family: Arial, sans-serif;
+    color: #333;
+    min-height: 100vh;
+}
+
+
+/* =========================
+   MAIN HEADING
+========================= */
+
+.container.text-center {
+    padding: 35px 0 25px;
+}
+
+.container.text-center h1 {
+    font-size: 38px;
+    font-weight: 700;
+    color: #0d6efd;
+     text-shadow: 
+        2px 2px 3px rgba(0, 0, 0, 0.25),
+        0 0 10px rgba(13, 110, 253, 0.25);
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+
+/* =========================
+   TASK FORM
+========================= */
+
+.task-from {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+    margin-bottom: 30px;
+}
+
+.task-from label {
+    font-weight: 600;
+    color: #444;
+}
+
+.task-from input {
+    height: 45px;
+    border: 1px solid #d9dfe7;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.task-from input:focus {
+    border-color: #0d6efd;
+    box-shadow: 0 0 0 3px rgba(13, 110, 253, 0.12);
+}
+
+
+/* =========================
+   ADD TASK BUTTON
+========================= */
+
+.task-from .btn-primary {
+    height: 45px;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.task-from .btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(13, 110, 253, 0.3);
+}
+
+
+/* =========================
+   TABLE CONTAINER
+========================= */
+
+.container > .table {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+}
+
+
+/* =========================
+   TABLE HEADER
+========================= */
+
+.table thead {
+    background: #0d6efd;
+    color: white;
+}
+
+.table thead th {
+    padding: 15px;
+    font-size: 15px;
+    border: none;
+}
+
+
+/* =========================
+   TABLE BODY
+========================= */
+/* =========================
+   ATTRACTIVE TABLE BORDER
+========================= */
+
+.table {
+    border: 2px solid #0d6efd !important;
+    border-radius: 15px;
+    overflow: hidden;
+    background: white;
+    box-shadow: 0 5px 20px rgba(13, 110, 253, 0.15);
+}
+
+/* Table cells border */
+.table th,
+.table td {
+    border: 1px solid #dbe7f5 !important;
+}
+
+/* Header border */
+.table thead {
+    border-bottom: 3px solid #084298;
+}
+
+/* Header cells */
+.table thead th {
+    border-right: 1px solid rgba(255, 255, 255, 0.3) !important;
+}
+
+/* Remove last column's right border */
+.table th:last-child,
+.table td:last-child {
+    border-right: none !important;
+}
+
+/* Hover effect */
+.table tbody tr:hover {
+    background-color: #f0f7ff;
+    box-shadow: inset 0 0 10px rgba(13, 110, 253, 0.08);
+}
+
+/* Rounded top corners */
+.table thead th:first-child {
+    border-top-left-radius: 12px;
+}
+
+.table thead th:last-child {
+    border-top-right-radius: 12px;
+}
+.table tbody td {
+    padding: 15px;
+    vertical-align: middle;
+    border-bottom: 1px solid #eee;
+}
+
+.table tbody tr {
+    transition: 0.3s;
+}
+
+.table tbody tr:hover {
+    background-color: #f5f9ff;
+    transform: scale(1.005);
+}
+
+
+/* =========================
+   STATUS
+========================= */
+
+.status-pending {
+    background: #fff3cd;
+    color: #856404;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 600;
+    display: inline-block;
+}
+
+.status-completed {
+    background: #d1e7dd;
+    color: #0f5132;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 600;
+    display: inline-block;
+}
+
+
+/* =========================
+   ACTION BUTTONS
+========================= */
+
+.table .btn {
+    width: 40px;
+    height: 38px;
+    border-radius: 8px;
+    margin-right: 5px;
+    transition: 0.3s;
+}
+
+.table .btn:hover {
+    transform: translateY(-2px);
+}
+
+.btn-success {
+    background: #198754;
+    border: none;
+}
+
+.btn-danger {
+    background: #dc3545;
+    border: none;
+}
+
+
+/* =========================
+   MOBILE RESPONSIVE
+========================= */
+
+@media (max-width: 768px) {
+
+    .container.w-50 {
+        width: 95% !important;
+    }
+
+    .container.text-center h1 {
+        font-size: 28px;
+    }
+
+    .task-from {
+        padding: 20px;
+    }
+
+    .table {
+        font-size: 13px;
+    }
+
+    .table thead th,
+    .table tbody td {
+        padding: 10px 6px;
+    }
+
+    .table .btn {
+        width: 34px;
+        height: 34px;
+        padding: 5px;
+    }
+}
